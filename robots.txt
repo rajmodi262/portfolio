@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raj-modi-iota.vercel.app/sitemap.xml

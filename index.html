@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className = "js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raj Modi | Builds it, then proves it works</title>
+<meta name="description" content="Raj Modi, final-year B.Tech CSE (AI and Data Science) at MIT-WPU Pune. AI agents, data platforms and full-stack apps, each with tested numbers behind it.">
+<meta name="theme-color" content="#FAF9F6">
+<!-- Social preview (LinkedIn needs the full image URL) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Raj Modi | Data Scientist, AI Engineer, Full-stack">
+<meta property="og:description" content="AI agents, data platforms and web apps, with tested numbers behind each one. Open to internships, January to June 2027.">
+<meta property="og:image" content="https://raj-modi-iota.vercel.app/og-image.jpg">
+<meta property="og:url" content="https://raj-modi-iota.vercel.app/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://raj-modi-iota.vercel.app/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Raj Modi","url":"https://raj-modi-iota.vercel.app/","description":"Final-year B.Tech CSE (AI and Data Science) student","affiliation":{"@type":"CollegeOrUniversity","name":"MIT World Peace University, Pune"},"sameAs":["https://linkedin.com/in/rajmodi2004","https://github.com/rajmodi262"]}</script>
+<link rel="preload" as="image" type="image/webp" imagesrcset="photo-640.webp 640w, photo-1000.webp 1000w" imagesizes="(max-width:900px) 300px, 46vw" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='32' fill='%230F172A'/><text x='32' y='42' font-family='Georgia' font-style='italic' font-size='28' fill='white' text-anchor='middle'>rm</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=22">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<button type="button" id="still" class="still-btn" aria-pressed="false"><i aria-hidden="true">❚❚</i><span>Pause motion</span></button>
+
+<div class="cursor" aria-hidden="true"><i></i></div>
+<div class="peek" aria-hidden="true"><div class="peek-bar"><i></i><i></i><i></i><span></span></div><img alt=""></div>
+<div class="progress" aria-hidden="true"><i id="prog"></i></div>
+<div class="grain" aria-hidden="true"></div>
+<canvas id="net" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="mono-badge">rm</span><span class="brand-name">Raj Modi</span></a>
+  <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+  <nav id="siteNav" aria-label="Main">
+    <a href="#top" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#work">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#terminal">Terminal</a>
+  </nav>
+  <a class="nav-cta" href="#contact" aria-expanded="false" aria-controls="contactPop"><i></i>Let’s talk</a>
+  <div class="contact-pop" id="contactPop" role="dialog" aria-label="Contact Raj" hidden>
+    <p class="cp-head"><i></i>Open to internships, January to June 2027</p>
+    <div class="cp-row">
+      <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="" width="20" height="20">
+      <a href="mailto:rajmodi262@gmail.com"><small>Email</small>rajmodi262@gmail.com</a>
+      <button type="button" id="popCopy" class="cp-copy">Copy</button>
+    </div>
+    <div class="cp-row">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#0F766E" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.22 2.2z"/></svg>
+      <a href="tel:+918817130400"><small>Phone</small>+91 88171 30400</a>
+      <a class="cp-copy cp-wa" href="https://wa.me/918817130400" target="_blank" rel="noopener" aria-label="Chat with Raj on WhatsApp">WhatsApp</a>
+    </div>
+    <a class="cp-row" href="https://linkedin.com/in/rajmodi2004" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#0A66C2" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      <span><small>LinkedIn</small>linkedin.com/in/rajmodi2004</span><b>↗</b>
+    </a>
+    <a class="cp-row" href="https://github.com/rajmodi262" target="_blank" rel="noopener">
+      <img src="https://cdn.simpleicons.org/github/0F172A" alt="" width="20" height="20">
+      <span><small>GitHub</small>github.com/rajmodi262</span><b>↗</b>
+    </a>
+    <a class="cp-row" href="Raj_Modi_Resume.pdf" target="_blank" rel="noopener">
+      <span class="cp-ico">CV</span>
+      <span>Résumé</span><b>↗</b>
+    </a>
+    <p class="cp-foot">Based in Pune, India</p>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="hero-name" aria-label="Raj Modi">
+    <span class="first split grad" data-text="RAJ">RAJ</span>
+    <span class="last split grad-warm" data-text="Modi"><em>Modi</em></span>
+  </h1>
+  <img class="hero-photo" src="photo-1000.webp" srcset="photo-640.webp 640w, photo-1000.webp 1000w" sizes="(max-width:900px) 300px, 46vw" width="1000" height="1000" fetchpriority="high" alt="Portrait of Raj Modi" onerror="this.remove()">
+
+  <div class="hero-left">
+    <p class="term-line"><span class="prompt">raj@pune:~$</span> <span id="typed"></span><b class="caret">_</b></p>
+    <p class="role">I'm a <span class="role-word">data science and AI</span> student</p>
+    <p class="degree">Final-year B.Tech CSE (AI and Data Science), MIT-WPU Pune · CGPA 8.22</p>
+    <p class="lede">I build AI agents, data platforms and web apps, then I test them until the numbers hold up.</p>
+  </div>
+
+  <div class="hero-right">
+    <div class="btns">
+      <a class="btn dark magnetic" href="#work">Explore projects <span>&rarr;</span></a>
+      <a class="btn light magnetic" href="Raj_Modi_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF) ↗</a>
+    </div>
+    <p class="status"><i></i>Open to internships, January to June 2027</p>
+    <a class="dare" href="#game">Can you catch my AI's mistake? ↓</a>
+  </div>
+  <a class="scroll-hint" href="#about" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="statement">
+  <div class="st-inner">
+    <p class="kicker light scramble">01 / About me</p>
+    <h2 class="st-text">I turn messy data and loose requirements into <em>software that people can check</em>, with numbers to back it up.</h2>
+    <ul class="st-facts">
+      <li><b>B.Tech CSE, AI &amp; DS</b><span>MIT-WPU, 2023 to 2027</span></li>
+      <li><b>6-month industry project</b><span>Skoda Auto Volkswagen India</span><button type="button" class="certwin-btn cert-open" aria-haspopup="dialog"><i>✓</i>View certificate (check validity)</button></li>
+      <li><b>Pune, India</b><span>where I'm based</span></li>
+      <li><b>January 2027</b><span>free to start an internship</span></li>
+    </ul>
+    <p class="st-note">AI agents that read the news, models that flag money laundering, SQL over tens of gigabytes, and the web apps around them. Each project below also states one thing it cannot do yet.</p>
+  </div>
+</section>
+
+<!-- certificate window, opened from the two certificate buttons -->
+<dialog id="proof" class="certwin" aria-labelledby="proofTitle">
+  <div class="certwin-head">
+    <div><h3 id="proofTitle">Certificate of completion</h3><p>Skoda Auto Volkswagen India · 1 Sep 2025 to 25 Feb 2026</p></div>
+    <button type="button" class="certwin-x" id="proofClose" aria-label="Close">✕</button>
+  </div>
+  <p class="certwin-text">Project: VGA Training Room Booking Automation, assigned to three students of MIT World Peace University. The certificate says the project outcomes met the standards and objectives set by the company. It names the faculty mentor and is signed by the Head of the Group Training Academy, India, and a Brand Director.</p>
+  <div class="certwin-pics">
+    <figure><a href="shots/skoda-certificate.jpg" target="_blank" rel="noopener"><img src="shots/skoda-certificate.jpg" loading="lazy" width="1100" height="1334" alt="Certificate from Skoda Auto Volkswagen India for Raj Modi, project VGA Training Room Booking Automation"></a><figcaption>My certificate. Tap to open it full size.</figcaption></figure>
+    <figure><img src="shots/skoda-team.jpg" loading="lazy" width="900" height="1146" alt="The three-member project team holding their certificates at the Volkswagen Group Academy"><figcaption>Our team of three, with our certificates.</figcaption></figure>
+  </div>
+</dialog>
+
+<!-- WHY -->
+<section class="wrap">
+  <div class="dark-band reveal">
+    <p class="kicker light scramble">02 / At a glance</p>
+    <h2 class="title light">Why teams can <em class="mint">trust my work</em>.</h2>
+    <div class="why">
+      <div class="tilt"><b class="w1">1</b><span>real client project</span><h3>Delivered for a client</h3><p>Six months with the Volkswagen Group Academy: requirements, review calls and a 12-document handover.</p></div>
+      <div class="tilt"><b class="w2">5,301</b><span>planted test errors</span><h3>Tests before claims</h3><p>I put deliberate mistakes into my own AI's output, then count how many my checks catch. I call them planted errors.</p></div>
+      <div class="tilt"><b class="w3">Top 10%</b><span>Smart India Hackathon</span><h3>Leads teams</h3><p>Team lead of six at the MIT-WPU round of SIH 2025 (Rank 63), and Joint President of the Student Alumni Relations Society.</p></div>
+      <div class="tilt"><b class="w4">95</b><span>SQL skill test</span><h3>Strong on data</h3><p>Skill tests on the insiderOne website, Dec 2026: Excel 98, SQL 95 and Dashboards 93 out of 100.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GAME: the planted-error idea, playable -->
+<section id="game" class="wrap">
+  <div class="game reveal">
+    <div>
+      <p class="kicker scramble">Try it yourself</p>
+      <h2 class="game-h">Catch the planted error.</h2>
+      <p>This is how I test my AI. Read the text, then tap the one fact that is wrong. The texts are made-up practice examples.</p>
+      <p class="game-score" id="gScore" aria-live="polite">Round 1 of 3</p>
+    </div>
+    <div>
+      <blockquote id="gText">Turn on JavaScript to play.</blockquote>
+      <div class="game-facts" id="gFacts"></div>
+      <p class="game-msg" id="gMsg" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER -->
+<div class="band" aria-hidden="true">
+  <div class="band-track"><span>BUILD ✦ TEST ✦ MEASURE ✦ SHIP ✦ BUILD ✦ TEST ✦ MEASURE ✦ SHIP ✦&nbsp;</span><span>BUILD ✦ TEST ✦ MEASURE ✦ SHIP ✦ BUILD ✦ TEST ✦ MEASURE ✦ SHIP ✦&nbsp;</span></div>
+</div>
+
+<!-- WHAT I DO -->
+<section class="wrap">
+  <p class="kicker scramble">03 / What I do</p>
+  <h2 class="title reveal">From raw data to <em class="grad">a working app</em>.</h2>
+  <p class="sub reveal">A dashboard is only as good as the data under it, and an AI feature is only as good as the checks around it. So I work on all three parts: the data, the AI and the app.</p>
+  <p class="swipe">Swipe for all 3 →</p>
+  <div class="cards3" tabindex="0" role="group" aria-label="What I do, 3 cards">
+    <article class="card reveal tilt">
+      <div class="card-top"><span class="ico ico-1">✦</span><span class="num">01</span></div>
+      <h3>AI agents &amp; ML</h3>
+      <p>Agents that read news and documents, models that score risk, and rule checks that catch the model's mistakes.</p>
+      <ul class="tags t1"><li>LangGraph</li><li>LightGBM</li><li>scikit-learn</li><li>RAG</li><li>Gemini</li><li>Groq</li></ul>
+      <p class="proof">✓ Caught 2,437 of 2,438 errors I planted as a test</p>
+    </article>
+    <article class="card reveal tilt">
+      <div class="card-top"><span class="ico ico-2">▦</span><span class="num">02</span></div>
+      <h3>Data &amp; analytics</h3>
+      <p>Cleaning large raw datasets in SQL and Python, then dashboards and recommendations managers can act on.</p>
+      <ul class="tags t2"><li>SQL</li><li>DuckDB</li><li>pandas</li><li>Power BI</li><li>Excel</li><li>PostgreSQL</li></ul>
+      <p class="proof">✓ 39 GB cleaned with 58 data checks</p>
+    </article>
+    <article class="card reveal tilt">
+      <div class="card-top"><span class="ico ico-3">&lt;/&gt;</span><span class="num">03</span></div>
+      <h3>Full-stack apps</h3>
+      <p>Web pages, APIs and databases with user roles, tested automatically and put online.</p>
+      <ul class="tags t3"><li>TypeScript</li><li>React</li><li>Next.js</li><li>FastAPI</li><li>Docker</li><li>Java</li></ul>
+      <p class="proof">✓ 68 tests run on every Keystone code change</p>
+    </article>
+  </div>
+</section>
+
+<!-- WORK: stacking cards -->
+<section id="work" class="wrap">
+  <p class="kicker scramble">04 / Selected work</p>
+  <div class="head-row">
+    <div>
+      <h2 class="title reveal">Five builds, <em class="grad">every number checked</em>.</h2>
+      <p class="sub reveal">Each one links to its code and names one limit. Three of them are live.</p>
+    </div>
+    <a class="btn light small magnetic" href="https://github.com/rajmodi262" target="_blank" rel="noopener">All code on GitHub ↗</a>
+  </div>
+
+  <p class="swipe">Swipe for all 5 →</p>
+  <div class="stack" tabindex="0" role="group" aria-label="Projects, 5 cards">
+    <article class="px p-rose" data-shot="shots/phantom-hunter.jpg" data-url="rajmodi262.github.io/phantom-hunter">
+      <div class="px-text">
+        <p class="px-idx" data-n="01" aria-hidden="true"></p>
+        <p class="cat">AI agents · data-centre tracking</p>
+        <h3>Phantom Hunter</h3>
+        <p>AI agents read the news and turn it into a clean table of data-centre projects in four countries, shown on a 3D globe. Rule checks compare every extracted fact with its source article. Made for sales and investment teams, who lose months on projects that never get built.</p>
+        <div class="metrics"><div><b>2,678</b><span>articles read</span></div><div><b>398</b><span>projects tracked</span></div><div><b>98.5%</b><span>of 5,301 planted errors caught</span></div></div>
+        <ul class="tags t3"><li>LangGraph</li><li>Gemini</li><li>Groq</li><li>React</li><li>Three.js</li><li>Power BI</li></ul>
+        <div class="links"><a aria-label="Live demo: Phantom Hunter" href="https://rajmodi262.github.io/phantom-hunter/" target="_blank" rel="noopener">Live demo →</a><a class="gh" aria-label="GitHub: Phantom Hunter" href="https://github.com/rajmodi262/phantom-hunter" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <p class="note">Team of four · every commit in the public code is from my account</p>
+        <p class="limit"><b>Limit:</b> before construction starts, its build score is no better than chance.</p>
+      </div>
+      <div class="px-art"><canvas data-art="globe" aria-hidden="true"></canvas><img class="shot" src="shots/phantom-hunter.jpg" loading="lazy" alt="Screenshot of the Phantom Hunter app"></div>
+    </article>
+
+    <article class="px p-amber" data-shot="shots/verita.jpg" data-url="verita-v2-web.onrender.com">
+      <div class="px-text">
+        <p class="px-idx" data-n="02" aria-hidden="true"></p>
+        <p class="cat">Money-laundering detection</p>
+        <h3>Verita v2</h3>
+        <p>A LightGBM model, trained on 5.08 million synthetic payments from IBM's public dataset, flags money laundering far better than fixed rules do. Investigators get their own case screens, an AI model drafts each report, and a fact-checker tests the draft.</p>
+        <div class="metrics"><div><b>50.3%</b><span>F1 score, vs 7.3% for fixed rules</span></div><div><b>2,437</b><span>of 2,438 planted errors caught</span></div><div><b>4</b><span>user roles</span></div></div>
+        <ul class="tags t4"><li>LightGBM</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>Docker</li></ul>
+        <div class="links"><a aria-label="Live demo: Verita v2" href="https://verita-v2-web.onrender.com" target="_blank" rel="noopener">Live demo →</a><a class="gh" aria-label="GitHub: Verita v2" href="https://github.com/rajmodi262/verita-v2" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <p class="limit"><b>F1 score</b> rewards catching launderers and punishes false alarms; 100% is perfect. <b>Limit:</b> synthetic data only, not proven on real bank payments. The free demo server may need a minute to wake up.</p>
+      </div>
+      <div class="px-art"><canvas data-art="graph" aria-hidden="true"></canvas><img class="shot" src="shots/verita.jpg" loading="lazy" alt="Screenshot of the Verita v2 app"></div>
+    </article>
+
+    <article class="px p-blue">
+      <div class="px-text">
+        <p class="px-idx" data-n="03" aria-hidden="true"></p>
+        <p class="cat">Which doctors to visit · real Medicare data</p>
+        <h3>PharmaTarget</h3>
+        <p>Cleaned 80 million rows of real Medicare data into a searchable table of prescribers. It tells a pharma sales team which doctors to visit. On unseen data, my list beat the usual one, which simply picks the biggest prescribers. I also found that privacy rules hide part of the claim volume.</p>
+        <div class="metrics"><div><b>39 GB</b><span>raw data cleaned</span></div><div><b>1.38M</b><span>prescribers</span></div><div><b>1.19x</b><span>the market-share gains of the usual list</span></div></div>
+        <ul class="tags t1"><li>DuckDB SQL</li><li>pandas</li><li>scikit-learn</li><li>FastAPI</li><li>React</li></ul>
+        <div class="links"><span class="muted">240 Python + 73 front-end tests</span><a class="gh" aria-label="GitHub: PharmaTarget" href="https://github.com/rajmodi262/pharmatarget" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <p class="limit"><b>Limit:</b> it does not prove that sales visits cause prescriptions. <b>No live demo:</b> it is not hosted now, but the code includes the setup files.</p>
+      </div>
+      <div class="px-art"><canvas data-art="bars" aria-hidden="true"></canvas></div>
+    </article>
+
+    <article class="px p-green" data-shot="shots/keystone.jpg" data-url="keystone-app-two.vercel.app">
+      <div class="px-text">
+        <p class="px-idx" data-n="04" aria-hidden="true"></p>
+        <p class="cat">Construction document platform</p>
+        <h3>Keystone</h3>
+        <p>Reads a building project's specs, drawings and site queries, and flags values that disagree. Example: the spec asks for concrete of strength 30 MPa, the drawing says 25 MPa. It also lists counts, areas and volumes straight from the 3D building model.</p>
+        <div class="metrics"><div><b>68</b><span>tests run on every code change</span></div><div><b>5</b><span>user roles</span></div><div><b>3</b><span>versions of IFC, the standard 3D building file, tested</span></div></div>
+        <ul class="tags t2"><li>TypeScript</li><li>Next.js</li><li>tRPC</li><li>Prisma</li><li>PostgreSQL</li><li>web-ifc</li></ul>
+        <div class="links"><a aria-label="Live app: Keystone" href="https://keystone-app-two.vercel.app" target="_blank" rel="noopener">Live app →</a><a class="gh" aria-label="GitHub: Keystone" href="https://github.com/rajmodi262/keystone" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <p class="limit"><b>Limit:</b> shown on a demo project so far, not on a real building site.</p>
+      </div>
+      <div class="px-art"><canvas data-art="building" aria-hidden="true"></canvas><img class="shot" src="shots/keystone.jpg" loading="lazy" alt="Screenshot of the Keystone app"></div>
+    </article>
+
+    <article class="px p-violet">
+      <div class="px-text">
+        <p class="px-idx" data-n="05" aria-hidden="true"></p>
+        <p class="cat">Parking booking service</p>
+        <h3>SnapPark</h3>
+        <p>A Spring Boot service where drivers scan a QR code to hold a parking bay. In my first version, two drivers who tapped at the same moment could both get one bay. Now only one can win, and a test that sends 32 requests at once checks it.</p>
+        <div class="metrics"><div><b>32</b><span>requests at once in the test</span></div><div><b>66</b><span>tests</span></div><div><b>0</b><span>double bookings in that test</span></div></div>
+        <ul class="tags t5"><li>Java 21</li><li>Spring Boot</li><li>PostgreSQL</li><li>Testcontainers</li><li>Docker</li></ul>
+        <div class="links"><span class="muted">Second version, rebuilt in Spring Boot</span><a class="gh" aria-label="GitHub: SnapPark" href="https://github.com/rajmodi262/snappark-spring" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <p class="limit"><b>Limit:</b> drivers have no login yet. <b>No live demo:</b> it runs on your own computer with one Docker command.</p>
+      </div>
+      <div class="px-art"><canvas data-art="parking" aria-hidden="true"></canvas></div>
+    </article>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="wrap">
+  <p class="kicker scramble">05 / Skills</p>
+  <h2 class="title reveal">The toolkit, <em class="grad">tied to real work</em>.</h2>
+  <p class="sub reveal">Each group says where I used it.</p>
+</section>
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+<div class="marquee reverse" aria-hidden="true"><div class="track" id="track2"></div></div>
+<section class="wrap">
+  <div class="cats reveal">
+    <div><p class="c-l v1">ML &amp; statistics</p><p>scikit-learn · LightGBM · XGBoost · SHAP · hypothesis testing</p><p class="used-in">Used in: PharmaTarget, Verita</p></div>
+    <div><p class="c-l v2">AI engineering</p><p>LangGraph · RAG · MCP · Gemini · Groq · Ollama</p><p class="used-in">Used in: Phantom Hunter, Verita, Keystone (MCP)</p></div>
+    <div><p class="c-l v3">Data &amp; BI</p><p>SQL · DuckDB · pandas · Power BI (DAX) · Excel</p><p class="used-in">Used in: PharmaTarget, Phantom Hunter, Skoda</p></div>
+    <div><p class="c-l v4">Databases</p><p>PostgreSQL · pgvector · DuckDB</p><p class="used-in">Used in: Verita, Keystone, PharmaTarget</p></div>
+    <div><p class="c-l v1">Languages</p><p>Python · SQL · TypeScript · Java</p><p class="used-in">Used in: all five projects</p></div>
+    <div><p class="c-l v2">Web</p><p>React · Next.js · FastAPI · Spring Boot · Three.js</p><p class="used-in">Used in: Keystone, Verita, SnapPark</p></div>
+    <div><p class="c-l v3">DevOps &amp; testing</p><p>Docker · GitHub Actions · Vercel · Vitest · Playwright</p><p class="used-in">Used in: Verita, Keystone, PharmaTarget, SnapPark</p></div>
+    <div><p class="c-l v4">CS core</p><p>DBMS · Operating Systems · Machine Learning · Statistics</p><p class="used-in">From: college courses</p></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="wrap">
+  <p class="kicker scramble">06 / Experience &amp; recognition</p>
+  <h2 class="title reveal">Proven <em class="grad">outside the classroom</em>.</h2>
+  <div class="exp">
+    <article class="card job reveal tilt">
+      <div class="card-top"><span class="ico ico-2">▣</span><span class="pill">industry project</span></div>
+      <p class="when">Sep 2025 – Feb 2026</p>
+      <h3>Training Room Booking Automation</h3>
+      <p class="org">Skoda Auto Volkswagen India · VW Group Academy, Pune</p>
+      <div class="mega"><b>98.5%</b><span>of yearly room bookings placed automatically (1,224 of 1,243), in under 10 seconds</span></div>
+      <ul class="dots">
+        <li>In a team of three, delivered a Windows tool that books training rooms from the Academy's Excel calendar, with no double bookings. The other 19 found no suitable room free.</li>
+        <li>Owned the utilisation analytics module, showing managers which of 22 rooms are full or empty, with one-click Excel reports.</li>
+        <li>Gathered requirements from training staff, joined client review calls and co-wrote the 12-document handover.</li>
+      </ul>
+      <button type="button" class="certwin-btn cert-open" aria-haspopup="dialog"><i>✓</i>View certificate (check validity)</button>
+    </article>
+    <div class="awards">
+      <div class="award reveal tilt"><span class="ico ico-1">♛</span><div><h4>Rank 63 (top 10%) · Smart India Hackathon</h4><p>2025 · led a team of six. We wrote a Python program that draws kolam, a traditional South Indian floor art. It is now a web app. <a href="https://github.com/rajmodi262/Kolam-and-Kaleidoscope-Designer-with-Chitra" target="_blank" rel="noopener">Kolam code ↗</a> · <a href="https://youtu.be/GzkkZTPOMR0" target="_blank" rel="noopener">Demo video ↗</a></p></div></div>
+      <div class="award reveal tilt"><span class="ico ico-2">★</span><div><h4>Joint President · Student Alumni Relations Society</h4><p>MIT-WPU · plus Execution Head, RIDE 2025 (3,000+ participants)</p></div></div>
+      <div class="award reveal tilt"><span class="ico ico-2">{ }</span><div><h4>Open-source contribution · OpenDP SmartNoise</h4><p><a href="https://github.com/opendp/smartnoise-sdk/pull/648" target="_blank" rel="noopener">Pull request 648 ↗</a> · submitted, waiting for review</p></div></div>
+      <div class="award reveal tilt"><span class="ico ico-3">✓</span><div><h4>Generative AI in Action · IBM</h4><p><a href="https://www.credly.com/badges/42b52b27-b190-4fe2-bb5b-66b4fffba8a2" target="_blank" rel="noopener">Credly badge ↗</a> · plus IBM Data Visualization</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TERMINAL -->
+<section id="terminal" class="wrap">
+  <p class="kicker scramble">07 / Ask my terminal</p>
+  <h2 class="title reveal">Prefer the command line? <em class="grad">Type away</em>.</h2>
+  <div class="term reveal">
+    <div class="term-bar"><i></i><i></i><i></i><span>raj@portfolio: ~</span></div>
+    <div class="term-body" id="termBody">
+      <p class="t-dim">Welcome. Type <b>help</b> to see what I can answer. Try <b>projects</b> or <b>hire</b>.</p>
+    </div>
+    <form class="term-in" id="termForm" autocomplete="off">
+      <label for="termInput" class="prompt">raj@portfolio:~$</label>
+      <input id="termInput" spellcheck="false" aria-label="Terminal command">
+    </form>
+  </div>
+  <div class="chips-row" id="termChips"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="wrap">
+  <div class="cta reveal">
+    <canvas id="ctaCanvas" aria-hidden="true"></canvas>
+    <p class="kicker scramble">08 / What's next</p>
+    <h2 class="title">Need an intern who <em class="grad">builds and checks</em>?</h2>
+    <p class="sub">I'm available for a six-month internship from January 2027, in data science, AI or full-stack roles. Tell me what you're building.</p>
+    <div class="btns center">
+      <a class="btn dark magnetic" href="mailto:rajmodi262@gmail.com">Get in touch <span>→</span></a>
+      <button class="btn light magnetic" id="copyMail" type="button">Copy: <span>rajmodi262@gmail.com</span></button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap foot">
+  <div>
+    <h3>Let's build something <em class="grad">useful</em>.</h3>
+    <a class="mail" href="mailto:rajmodi262@gmail.com">✉ rajmodi262@gmail.com</a>
+  </div>
+  <div><p class="kicker">Pages</p><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#terminal">Terminal</a></div>
+  <div><p class="kicker">Elsewhere</p><a href="https://github.com/rajmodi262" target="_blank" rel="noopener">GitHub ↗</a><a href="https://linkedin.com/in/rajmodi2004" target="_blank" rel="noopener">LinkedIn ↗</a><a href="Raj_Modi_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF) ↗</a></div>
+  <p class="copy">© 2026 Raj Modi. Hand-built with HTML, CSS and JavaScript. Last updated December 2026.</p>
+  <p class="copy right">Pune, India</p>
+</footer>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" integrity="sha384-B2WBjDzEjJpYvhmi2UyEn7rektqkf5suS6sNoyyrf0EBAwBHdkiXxIlU0V5Ru2ed" crossorigin="anonymous" defer></script>
+<script src="main.js?v=22" defer onerror="document.documentElement.className=''"></script>
+</body>
+</html>
